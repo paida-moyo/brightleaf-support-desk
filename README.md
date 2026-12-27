@@ -119,4 +119,4 @@ This project shows the full path from an incoming email to a safe, reviewable re
 
 ## Author
 
-Built by Paidamoyo
+<a href="https://www.linkedin.com/in/paidamoyo-mandizvidza/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" alt="LinkedIn" width="20" height="20"></a>&nbsp;&nbsp;Paidamoyo
